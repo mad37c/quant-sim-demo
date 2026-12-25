@@ -131,8 +131,8 @@ with tab2:
                     mime="text/csv"
                 )
                 
-st.sidebar.divider()
-st.sidebar.caption(
+st.divider()
+st.caption(
     "**Disclaimer:** For historical research and statistical simulation only. "
     "Not financial advice, trade signals, or live brokerage execution. "
     "Simulated results do not guarantee future performance."
