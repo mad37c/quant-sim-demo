@@ -130,3 +130,10 @@ with tab2:
                     file_name=f"{bt_ticker}_backtest_log.csv",
                     mime="text/csv"
                 )
+                
+st.sidebar.divider()
+st.sidebar.caption(
+    "**Disclaimer:** For historical research and statistical simulation only. "
+    "Not financial advice, trade signals, or live brokerage execution. "
+    "Simulated results do not guarantee future performance."
+)
